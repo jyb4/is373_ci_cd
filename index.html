@@ -85,11 +85,11 @@
 
     <h3>Stories, hosting limits, and planned evaluation</h3>
     <table><thead><tr><th>Story / question</th><th>Planned check</th><th>Status</th></tr></thead><tbody>
-      <tr><td>A member asks for a mood or genre and receives relevant Top Matches.</td><td>Use 3–5 saved test prompts; manually judge whether the displayed matches fit each prompt.</td><td class="planned">Planned</td></tr>
+      <tr><td>A member asks for a mood or genre and receives relevant Top Matches.</td><td><strong>User-reported result:</strong> a “horror” request returned a response with Top Matches including <em>The Terror</em> and <em>Slasher</em>. The supplied screenshot shows the result cards and recommendation reasons. A 3–5-prompt relevance-rate run is still planned.</td><td>Partially checked</td></tr>
       <tr><td>A request using different words still finds a suitable show.</td><td>Compare a paraphrased request with its expected show/category.</td><td class="planned">Planned</td></tr>
       <tr><td>An unsupported factual request does not look like a verified answer.</td><td>Record how the app handles a question outside the approved catalog scope.</td><td class="planned">Planned</td></tr>
-      <tr><td>A keyboard user can use Ask WatchVault.</td><td>Check Tab, Shift+Tab, Enter, and Escape to open, use, and close the interface without a mouse.</td><td class="planned">Planned</td></tr>
-      <tr><td>A phone user can read results.</td><td>Check navigation, Ask WatchVault drawer, and result cards at a narrow phone width.</td><td class="planned">Planned</td></tr>
+      <tr><td>A keyboard user can use Ask WatchVault.</td><td><strong>User-reported result:</strong> Tab, Shift+Tab, Enter, and Escape worked for the tested Ask WatchVault interaction.</td><td>Checked</td></tr>
+      <tr><td>A phone user can read results.</td><td><strong>User-reported result:</strong> Ask WatchVault was reviewed on a mobile-sized layout and looked good; the interface had been remodeled for smaller screens. The supplied screenshot shows the narrow layout with the prompt, recommendations, and Top Matches cards readable.</td><td>Checked</td></tr>
     </tbody></table>
     <p><strong>Useful measure:</strong> recommendation relevance rate = number of test prompts whose displayed Top Matches fit the request ÷ total tested prompts. <strong>Tool:</strong> GitHub Issues will track improvements; Django tests and the <a href="https://github.com/jyb4/WatchVault/blob/main/.github/workflows/ci.yml">CI workflow</a> will support repeatable code checks.</p>
     <p><strong>Hosting/resources:</strong> the hosted app is already available at <a href="https://watchvault.jybdeployment.com/">watchvault.jybdeployment.com</a>. <span class="limit">Limit:</span> this record has not measured production latency, model cost, or capacity; those should not be inferred from the hosted link.</p>
@@ -108,8 +108,8 @@
     </tbody></table>
     <h3>Changed · checked · next</h3>
     <p><strong>Changed:</strong> selected AI-forward full-stack engineer as the target direction, clarified that WatchVault uses vector retrieval but does not give direct answer citations, and acted on Derrick’s search and returning-user feedback.</p>
-    <p><strong>Checked:</strong> reviewed three original employer postings; checked the public WatchVault app/repository links and the RAG/import/CI source paths. Derrick’s feedback and the resulting change list are recorded above.</p>
-    <p><strong>Next:</strong> run the keyboard and phone checks, save 3–5 recommendation prompts with relevance results, and record those outcomes in this same record.</p>
+    <p><strong>Checked:</strong> reviewed three original employer postings; checked the public WatchVault app/repository links and the RAG/import/CI source paths. Derrick’s feedback and the resulting change list are recorded above. Keyboard use and the mobile layout were user-reported as working; the supplied screenshot records one “horror” recommendation result.</p>
+    <p><strong>Next:</strong> save 3–5 recommendation prompts with relevance results so the planned relevance-rate measure has a small actual result set, then complete the Canvas reflection and one-entry submission.</p>
   </section>
 
   <section id="canvas">
