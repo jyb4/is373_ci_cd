@@ -1,3 +1,3 @@
-# AI Engineering Portfolio Research
+# IS373 Review 1 Plan
 
-This repository hosts the GitHub Pages site for an individual class portfolio and RAG research record. WatchVault is the featured application and remains in its own repository: https://github.com/jyb4/WatchVault.
+This repository hosts the single planning record for an individual portfolio and WatchVault RAG app. It is not the finished portfolio website. WatchVault remains in its own repository: https://github.com/jyb4/WatchVault.
